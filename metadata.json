@@ -1,0 +1,6 @@
+{
+  "name": "ShopZone - Amazon Clone",
+  "description": "A feature-rich Amazon clone built with HTML5, CSS3, Vanilla JavaScript, and DummyJSON API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

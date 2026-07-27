@@ -1,0 +1,140 @@
+/* ==========================================================================
+   ShopZone - Responsive Stylesheet (responsive.css)
+   ========================================================================== */
+
+/* Large Tablets & Desktop Boundaries */
+@media (max-width: 1200px) {
+  .product-detail-container {
+    grid-template-columns: 360px 1fr;
+  }
+  
+  .purchase-card {
+    grid-column: span 2;
+  }
+}
+
+/* Medium Tablets & iPads */
+@media (max-width: 992px) {
+  .navbar-top {
+    flex-wrap: wrap;
+    height: auto;
+    padding-bottom: 10px;
+  }
+
+  .nav-search {
+    order: 3;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 8px;
+  }
+
+  .nav-location {
+    display: none;
+  }
+
+  .product-detail-container {
+    grid-template-columns: 1fr;
+  }
+
+  .purchase-card {
+    grid-column: 1;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+/* Mobile Devices & Phones */
+@media (max-width: 576px) {
+  .navbar-top {
+    padding: 8px 10px;
+  }
+
+  .logo-text {
+    font-size: 1.3rem;
+  }
+
+  .nav-sub {
+    display: none;
+  }
+
+  .nav-item {
+    padding: 4px;
+  }
+
+  .subnav-bar {
+    height: 34px;
+    font-size: 0.8rem;
+    padding: 0 10px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .product-card {
+    padding: 10px;
+  }
+
+  .card-image-wrapper {
+    height: 140px;
+  }
+
+  .product-title {
+    font-size: 0.85rem;
+  }
+
+  .current-price {
+    font-size: 1rem;
+  }
+
+  .footer-links-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 24px 16px;
+  }
+
+  .detail-gallery {
+    flex-direction: column-reverse;
+  }
+
+  .thumbnail-list {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .thumb-item {
+    width: 44px;
+    height: 44px;
+  }
+
+  .main-image-container {
+    height: 280px;
+  }
+
+  /* Cart Layout Mobile */
+  .cart-container-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    height: auto;
+    border-radius: var(--border-radius-md);
+    gap: 8px;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .newsletter-input {
+    height: 40px;
+    border-radius: 20px;
+  }
+
+  .newsletter-btn {
+    height: 40px;
+    border-radius: 20px;
+  }
+}

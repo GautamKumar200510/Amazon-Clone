@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopZone Your Orders</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/product.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Header Navbar -->
+  <header class="header-main">
+    <div class="navbar-top">
+      <a href="index.html" class="logo-container">
+        <span class="logo-text">Shop<span>Zone</span></span>
+        <span class="logo-tag">.com</span>
+      </a>
+
+      <div class="nav-location">
+        <span class="loc-icon">📍</span>
+        <div class="loc-text">
+          <span class="loc-sub">Deliver to</span>
+          <span class="loc-main">Select Address</span>
+        </div>
+      </div>
+
+      <form class="nav-search" action="products.html" method="GET">
+        <select class="search-category-select" name="category">
+          <option value="all">All Categories</option>
+        </select>
+        <div class="search-input-wrapper">
+          <input type="text" class="search-input" name="q" placeholder="Search orders or products..." autocomplete="off" />
+          <div class="search-suggestions"></div>
+        </div>
+        <button type="submit" class="search-btn">🔍</button>
+      </form>
+
+      <div class="nav-right">
+        <button class="dark-mode-toggle">🌙 Dark Mode</button>
+        <a href="login.html" class="nav-item">
+          <span class="nav-sub nav-account-sub">Hello, Sign in</span>
+          <span class="nav-main nav-account-main">Account & Lists ▾</span>
+        </a>
+        <a href="orders.html" class="nav-item">
+          <span class="nav-sub">Returns</span>
+          <span class="nav-main">& Orders</span>
+        </a>
+        <a href="cart.html" class="nav-item nav-cart">
+          <div class="cart-icon-wrapper">
+            🛒
+            <span class="cart-count">0</span>
+          </div>
+          <span class="nav-main">Cart</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Orders History Content -->
+  <main class="container" style="padding-top: 24px; padding-bottom: 40px;">
+    <div class="flex-between" style="margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+      <h1 style="font-size: 1.8rem; font-weight: 800;">Your Orders</h1>
+      <button id="logout-btn" class="btn btn-secondary" style="font-size: 0.85rem;">Sign Out</button>
+    </div>
+
+    <!-- Orders Filter Tabs -->
+    <div style="display: flex; gap: 20px; border-bottom: 1px solid var(--border-light); margin-bottom: 24px;">
+      <span style="font-weight: 800; border-bottom: 3px solid var(--color-brand); padding-bottom: 8px; font-size: 0.95rem; cursor: pointer;">Orders</span>
+      <span style="color: var(--text-muted); padding-bottom: 8px; font-size: 0.95rem; cursor: pointer;">Buy Again</span>
+      <span style="color: var(--text-muted); padding-bottom: 8px; font-size: 0.95rem; cursor: pointer;">Not Yet Shipped</span>
+      <span style="color: var(--text-muted); padding-bottom: 8px; font-size: 0.95rem; cursor: pointer;">Cancelled Orders</span>
+    </div>
+
+    <div id="orders-list-container"></div>
+  </main>
+
+  <footer class="footer-main">
+    <div class="footer-back-to-top">Back to top</div>
+    <div class="footer-bottom">
+      <div class="footer-copyright">© 1996-2026, ShopZone.com, Inc. or its affiliates.</div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('orders-list-container');
+      const orders = JSON.parse(localStorage.getItem('shopzone_orders') || '[]');
+
+      if (orders.length === 0) {
+        container.innerHTML = `
+          <div style="background: var(--bg-card); padding: 40px 20px; text-align: center; border-radius: var(--border-radius-md);">
+            <h2 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 8px;">No orders placed yet</h2>
+            <p style="color: var(--text-muted); margin-bottom: 20px;">Looks like you haven't placed an order in the last 30 days.</p>
+            <a href="products.html" class="btn btn-yellow" style="padding: 10px 24px; font-weight: 700;">Start Shopping</a>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = orders.map(order => `
+        <div style="background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--border-radius-md); margin-bottom: 20px; overflow: hidden; box-shadow: var(--shadow-sm);">
+          <div style="background: #f0f2f2; padding: 14px 20px; display: flex; justify-content: space-between; font-size: 0.85rem; border-bottom: 1px solid var(--border-light); flex-wrap: wrap; gap: 12px;">
+            <div>
+              <span style="color: var(--text-muted); display: block;">ORDER PLACED</span>
+              <strong style="color: var(--text-dark);">${order.date}</strong>
+            </div>
+            <div>
+              <span style="color: var(--text-muted); display: block;">TOTAL</span>
+              <strong style="color: var(--text-dark);">${order.total}</strong>
+            </div>
+            <div>
+              <span style="color: var(--text-muted); display: block;">SHIP TO</span>
+              <strong style="color: var(--text-link);">${window.ShopZone.user?.name || 'Customer'}</strong>
+            </div>
+            <div style="text-align: right;">
+              <span style="color: var(--text-muted); display: block;">ORDER # ${order.orderId}</span>
+              <span style="color: #2e7d32; font-weight: 700;">✔ Delivered</span>
+            </div>
+          </div>
+
+          <div style="padding: 20px;">
+            ${(order.items || []).map(item => `
+              <div style="display: flex; gap: 16px; margin-bottom: 16px; align-items: center; border-bottom: 1px dashed var(--border-light); padding-bottom: 12px;">
+                <img src="${item.thumbnail}" style="width: 70px; height: 70px; object-fit: contain; background: #fafafa; border-radius: 4px; padding: 4px;" />
+                <div style="flex: 1;">
+                  <h4 style="font-size: 0.95rem; font-weight: 700;"><a href="product.html?id=${item.id}">${item.title}</a></h4>
+                  <div style="font-size: 0.8rem; color: var(--text-muted);">Qty: ${item.quantity} | Price: $${item.price}</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                  <button onclick="showToast('Tracking info updated: Package in transit', 'info')" class="btn btn-yellow" style="font-size: 0.78rem; padding: 6px 12px;">Track Package</button>
+                  <button onclick="showToast('Review modal opened', 'success')" class="btn btn-secondary" style="font-size: 0.78rem; padding: 6px 12px;">Write a product review</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    });
+  </script>
+</body>
+</html>

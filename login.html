@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopZone Sign-In</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+</head>
+<body style="background: #ffffff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; padding: 20px;">
+
+  <!-- ShopZone Logo -->
+  <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+    <span class="logo-text" style="color: #0f1111; font-size: 2.2rem;">Shop<span style="color: var(--color-brand-hover);">Zone</span></span>
+  </a>
+
+  <!-- Login Card -->
+  <div style="width: 100%; max-width: 360px; border: 1px solid var(--border-light); border-radius: var(--border-radius-md); padding: 28px; box-shadow: var(--shadow-sm); background: #ffffff;">
+    <h1 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 16px;">Sign-In</h1>
+
+    <div id="auth-error-box" style="display: none; background: #ffebee; color: #c62828; padding: 10px; border-radius: 4px; font-size: 0.82rem; margin-bottom: 16px;"></div>
+
+    <form id="login-form" style="display: flex; flex-direction: column; gap: 14px;">
+      <div>
+        <label for="login-email" style="font-size: 0.85rem; font-weight: 700; display: block; margin-bottom: 4px;">Email or mobile phone number</label>
+        <input type="text" id="login-email" required placeholder="user@example.com" style="width: 100%; padding: 8px 10px; border: 1px solid #a6a6a6; border-radius: 3px; font-size: 0.9rem;" />
+      </div>
+
+      <div>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+          <label for="login-password" style="font-size: 0.85rem; font-weight: 700;">Password</label>
+          <button type="button" class="password-toggle-btn" data-target="login-password" style="background: none; color: var(--text-link); font-size: 0.78rem;">Show</button>
+        </div>
+        <input type="password" id="login-password" required placeholder="At least 6 characters" style="width: 100%; padding: 8px 10px; border: 1px solid #a6a6a6; border-radius: 3px; font-size: 0.9rem;" />
+      </div>
+
+      <button type="submit" class="btn btn-yellow" style="padding: 10px; font-weight: 700; font-size: 0.95rem; width: 100%;">Sign-In</button>
+
+      <div style="font-size: 0.75rem; color: var(--text-muted); line-height: 1.4; margin-top: 8px;">
+        By continuing, you agree to ShopZone's <a href="about.html">Conditions of Use</a> and <a href="about.html">Privacy Notice</a>.
+      </div>
+    </form>
+  </div>
+
+  <div style="margin-top: 24px; text-align: center; width: 100%; max-width: 360px;">
+    <div style="position: relative; text-align: center; margin-bottom: 16px;">
+      <hr style="border: none; border-top: 1px solid var(--border-light);" />
+      <span style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: #ffffff; padding: 0 10px; font-size: 0.78rem; color: var(--text-muted);">New to ShopZone?</span>
+    </div>
+    <a href="signup.html" class="btn btn-secondary" style="width: 100%; padding: 8px; font-size: 0.85rem; font-weight: 600;">Create your ShopZone account</a>
+  </div>
+
+  <footer style="margin-top: 40px; font-size: 0.72rem; color: var(--text-muted); text-align: center;">
+    <div>Conditions of Use | Privacy Notice | Help</div>
+    <div style="margin-top: 6px;">© 1996-2026, ShopZone.com, Inc. or its affiliates</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

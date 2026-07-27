@@ -1,0 +1,191 @@
+/* ==========================================================================
+   ShopZone - Footer Stylesheet (footer.css)
+   ========================================================================== */
+
+footer.footer-main {
+  background-color: var(--bg-subnav);
+  color: #ffffff;
+  margin-top: 40px;
+}
+
+/* Back to Top Bar */
+.footer-back-to-top {
+  background-color: #37475a;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.footer-back-to-top:hover {
+  background-color: #485769;
+}
+
+/* Main Multi-Column Links */
+.footer-links-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+}
+
+.footer-col-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #ffffff;
+}
+
+.footer-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-ul a {
+  color: #dddddd;
+  font-size: 0.85rem;
+  text-decoration: none !important;
+  transition: color var(--transition-fast);
+}
+
+.footer-ul a:hover {
+  color: #ffffff;
+  text-decoration: underline !important;
+}
+
+/* Mid Footer Line: Logo + Country Selector */
+.footer-mid {
+  border-top: 1px solid #3a4553;
+  padding: 24px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.footer-logo span {
+  color: var(--color-brand);
+}
+
+.footer-lang-btn,
+.footer-currency-btn {
+  border: 1px solid #848688;
+  border-radius: 3px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  color: #cccccc;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.footer-lang-btn:hover,
+.footer-currency-btn:hover {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+/* Newsletter Subscription Box */
+.footer-newsletter {
+  background-color: #131921;
+  padding: 24px 20px;
+  border-top: 1px solid #3a4553;
+  border-bottom: 1px solid #3a4553;
+  text-align: center;
+}
+
+.newsletter-content {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.newsletter-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.newsletter-desc {
+  font-size: 0.85rem;
+  color: #cccccc;
+}
+
+.newsletter-form {
+  display: flex;
+  width: 100%;
+  max-width: 460px;
+  height: 40px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 0 16px;
+  font-size: 0.9rem;
+  background-color: #ffffff;
+  color: #0f1111;
+}
+
+.newsletter-btn {
+  background-color: var(--color-brand);
+  color: #0f1111;
+  padding: 0 20px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: background-color var(--transition-fast);
+}
+
+.newsletter-btn:hover {
+  background-color: var(--color-brand-hover);
+}
+
+/* Bottom Legal Copyright */
+.footer-bottom {
+  background-color: #131921;
+  padding: 24px 20px;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #dddddd;
+}
+
+.footer-legal-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.footer-legal-links a {
+  color: #dddddd;
+  text-decoration: none !important;
+}
+
+.footer-legal-links a:hover {
+  text-decoration: underline !important;
+}
+
+.footer-copyright {
+  color: #999999;
+}

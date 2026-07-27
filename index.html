@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopZone - Online Shopping for Electronics, Apparel, Books, & More</title>
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/product.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Sticky Header Navbar -->
+  <header class="header-main">
+    <div class="navbar-top">
+      <!-- Logo -->
+      <a href="index.html" class="logo-container" id="main-logo-link">
+        <span class="logo-text">Shop<span>Zone</span></span>
+        <span class="logo-tag">.com</span>
+      </a>
+
+      <!-- Location Selector -->
+      <div class="nav-location" id="nav-location-btn">
+        <span class="loc-icon">📍</span>
+        <div class="loc-text">
+          <span class="loc-sub">Deliver to</span>
+          <span class="loc-main">Select Address</span>
+        </div>
+      </div>
+
+      <!-- Search Bar -->
+      <form class="nav-search" action="products.html" method="GET">
+        <select class="search-category-select" name="category">
+          <option value="all">All Categories</option>
+        </select>
+        <div class="search-input-wrapper">
+          <input type="text" class="search-input" name="q" placeholder="Search ShopZone products, brands, deals..." autocomplete="off" />
+          <div class="search-suggestions"></div>
+        </div>
+        <button type="submit" class="search-btn" aria-label="Search">🔍</button>
+      </form>
+
+      <!-- Nav Right Controls -->
+      <div class="nav-right">
+        <!-- Dark Mode Toggle -->
+        <button class="dark-mode-toggle" id="dark-mode-toggle-btn">🌙 Dark Mode</button>
+
+        <!-- Account / Sign In -->
+        <a href="login.html" class="nav-item">
+          <span class="nav-sub nav-account-sub">Hello, Sign in</span>
+          <span class="nav-main nav-account-main">Account & Lists ▾</span>
+        </a>
+
+        <!-- Returns & Orders -->
+        <a href="orders.html" class="nav-item">
+          <span class="nav-sub">Returns</span>
+          <span class="nav-main">& Orders</span>
+        </a>
+
+        <!-- Shopping Cart -->
+        <a href="cart.html" class="nav-item nav-cart">
+          <div class="cart-icon-wrapper">
+            🛒
+            <span class="cart-count">0</span>
+          </div>
+          <span class="nav-main">Cart</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Horizontal Subnav Bar -->
+    <nav class="subnav-bar">
+      <a class="subnav-item subnav-all-btn">☰ All</a>
+      <a href="products.html" class="subnav-item">Today's Deals</a>
+      <a href="products.html?category=electronics" class="subnav-item">Electronics</a>
+      <a href="products.html?category=mobile" class="subnav-item">Mobiles</a>
+      <a href="products.html?category=fashion" class="subnav-item">Fashion</a>
+      <a href="products.html?category=home-decoration" class="subnav-item">Home & Kitchen</a>
+      <a href="products.html?category=beauty" class="subnav-item">Beauty</a>
+      <a href="about.html" class="subnav-item">Customer Service</a>
+      <a href="contact.html" class="subnav-item">Registry & Gift Cards</a>
+    </nav>
+  </header>
+
+  <!-- Mobile Side Drawer Overlay -->
+  <div class="side-drawer-overlay"></div>
+  <aside class="side-drawer">
+    <div class="side-drawer-header">
+      👤 <span>Hello, Sign In</span>
+      <button class="side-drawer-close" style="margin-left: auto; background: none; color: white; font-size: 1.2rem; cursor: pointer;">✕</button>
+    </div>
+    <div class="side-drawer-content">
+      <div class="side-drawer-section">
+        <div class="side-drawer-title">Trending & Categories</div>
+        <a href="products.html" class="side-drawer-link">All Products (40+)</a>
+        <a href="products.html?category=electronics" class="side-drawer-link">Electronics & Gadgets</a>
+        <a href="products.html?category=smartphones" class="side-drawer-link">Smartphones & Mobiles</a>
+        <a href="products.html?category=groceries" class="side-drawer-link">Home & Kitchen Appliances</a>
+        <a href="products.html?category=beauty" class="side-drawer-link">Beauty & Personal Care</a>
+      </div>
+      <div class="side-drawer-section">
+        <div class="side-drawer-title">Account & Settings</div>
+        <a href="login.html" class="side-drawer-link">Sign In</a>
+        <a href="signup.html" class="side-drawer-link">Create Account</a>
+        <a href="orders.html" class="side-drawer-link">Your Orders</a>
+        <a href="cart.html" class="side-drawer-link">Shopping Cart</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Homepage Content -->
+  <main class="container" style="padding-top: 16px;">
+
+    <!-- Hero Image Banner Carousel Slider -->
+    <section class="hero-slider-container" style="position: relative; height: 380px; border-radius: var(--border-radius-md); overflow: hidden; margin-bottom: 24px; box-shadow: var(--shadow-md);">
+      <div class="hero-slide" style="position: absolute; width: 100%; height: 100%; background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); display: flex; align-items: center; padding: 40px; color: white; transition: opacity 0.5s ease;">
+        <div style="max-width: 500px; z-index: 3;">
+          <span style="background: var(--color-discount); padding: 4px 12px; font-weight: 800; border-radius: 20px; font-size: 0.8rem; text-transform: uppercase;">ShopZone Big Save Days</span>
+          <h1 style="font-size: 2.2rem; font-weight: 800; margin: 12px 0;">Up to 50% Off Top Electronics & Appliances</h1>
+          <p style="margin-bottom: 20px; font-size: 1rem; color: #e0e0e0;">Discover unmissable deals on smartphones, laptops, audio systems, and smart home appliances.</p>
+          <a href="products.html?category=electronics" class="btn btn-yellow" style="font-weight: 700; padding: 12px 28px;">Shop Electronics Now</a>
+        </div>
+      </div>
+
+      <div class="hero-slide" style="position: absolute; width: 100%; height: 100%; background: linear-gradient(135deg, #e65c00 0%, #F9D423 100%); display: flex; align-items: center; padding: 40px; color: #0f1111; transition: opacity 0.5s ease; opacity: 0;">
+        <div style="max-width: 500px; z-index: 3;">
+          <span style="background: #131921; color: white; padding: 4px 12px; font-weight: 800; border-radius: 20px; font-size: 0.8rem; text-transform: uppercase;">New Season Arrivals</span>
+          <h1 style="font-size: 2.2rem; font-weight: 800; margin: 12px 0;">Upgrade Your Style & Wardrobe</h1>
+          <p style="margin-bottom: 20px; font-size: 1rem;">Explore trending apparel, footwear, watches, and accessories with free express delivery.</p>
+          <a href="products.html?category=mens-shirts" class="btn btn-yellow" style="font-weight: 700; padding: 12px 28px;">Explore Fashion Deals</a>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <button class="hero-slider-prev" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); z-index: 10; background: rgba(0,0,0,0.5); color: white; width: 44px; height: 44px; border-radius: 50%; font-size: 1.5rem; cursor: pointer;">❮</button>
+      <button class="hero-slider-next" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); z-index: 10; background: rgba(0,0,0,0.5); color: white; width: 44px; height: 44px; border-radius: 50%; font-size: 1.5rem; cursor: pointer;">❯</button>
+      
+      <div class="hero-slider-dots" style="position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 10; display: flex; gap: 8px;"></div>
+    </section>
+
+    <!-- Homepage Category Quad Cards -->
+    <section id="category-sections-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 32px;"></section>
+
+    <!-- Today's Deals Section -->
+    <section style="background: var(--bg-card); padding: 24px; border-radius: var(--border-radius-md); margin-bottom: 32px; box-shadow: var(--shadow-sm);">
+      <div class="flex-between" style="margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+        <h2 style="font-size: 1.4rem; font-weight: 800;">⚡ Today's Top Deals</h2>
+        <a href="products.html" style="font-weight: 700; color: var(--text-link);">See All Deals →</a>
+      </div>
+      <div id="featured-deals-grid" class="product-grid"></div>
+    </section>
+
+    <!-- Top Brands Banner -->
+    <section style="background: #131921; color: white; padding: 28px; border-radius: var(--border-radius-md); margin-bottom: 32px; text-align: center;">
+      <h2 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 8px;">Featured Official Brand Stores</h2>
+      <p style="color: #cccccc; font-size: 0.9rem; margin-bottom: 20px;">100% Genuine Products direct from global manufacturers with Official Warranty</p>
+      <div style="display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; font-size: 1.1rem; font-weight: 700; color: var(--color-brand);">
+        <span>Apple</span> • <span>Samsung</span> • <span>Sony</span> • <span>Dell</span> • <span>Nike</span> • <span>Puma</span> • <span>L'Oreal</span>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Showcase -->
+    <section style="background: var(--bg-card); padding: 24px; border-radius: var(--border-radius-md); margin-bottom: 32px; box-shadow: var(--shadow-sm);">
+      <h2 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 20px; text-align: center;">What ShopZone Customers Say</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+        <div style="border: 1px solid var(--border-light); padding: 16px; border-radius: 8px; background: #fafafa;">
+          <div style="color: var(--color-star); margin-bottom: 6px;">★★★★★</div>
+          <p style="font-size: 0.88rem; margin-bottom: 12px; line-height: 1.4;">"Fastest delivery ever! Ordered my laptop yesterday and received it this morning with Prime. Highly recommended!"</p>
+          <div style="font-weight: 700; font-size: 0.82rem;">— Alex M.</div>
+        </div>
+        <div style="border: 1px solid var(--border-light); padding: 16px; border-radius: 8px; background: #fafafa;">
+          <div style="color: var(--color-star); margin-bottom: 6px;">★★★★★</div>
+          <p style="font-size: 0.88rem; margin-bottom: 12px; line-height: 1.4;">"Great price discounts and very easy returns process. ShopZone is my go-to for all online shopping."</p>
+          <div style="font-weight: 700; font-size: 0.82rem;">— Sophia K.</div>
+        </div>
+        <div style="border: 1px solid var(--border-light); padding: 16px; border-radius: 8px; background: #fafafa;">
+          <div style="color: var(--color-star); margin-bottom: 6px;">★★★★★</div>
+          <p style="font-size: 0.88rem; margin-bottom: 12px; line-height: 1.4;">"Customer service was so helpful when I needed to update my delivery location. 10/10 shopping experience."</p>
+          <div style="font-weight: 700; font-size: 0.82rem;">— David L.</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="quick-view-modal">
+    <div class="modal-card" id="quick-view-modal-content"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer-main">
+    <div class="footer-back-to-top" id="back-to-top">Back to top</div>
+
+    <div class="footer-newsletter">
+      <div class="newsletter-content">
+        <h3 class="newsletter-title">Subscribe to ShopZone Insider Deals</h3>
+        <p class="newsletter-desc">Get secret coupon codes and daily price-drop alerts directly in your inbox.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed to ShopZone Deals!', 'success');">
+          <input type="email" class="newsletter-input" placeholder="Enter your email address" required />
+          <button type="submit" class="newsletter-btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-links-container">
+      <div>
+        <h4 class="footer-col-title">Get to Know Us</h4>
+        <ul class="footer-ul">
+          <li><a href="about.html">About ShopZone</a></li>
+          <li><a href="about.html">Careers</a></li>
+          <li><a href="about.html">Press Center</a></li>
+          <li><a href="about.html">ShopZone Science</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Make Money with Us</h4>
+        <ul class="footer-ul">
+          <li><a href="products.html">Sell on ShopZone</a></li>
+          <li><a href="products.html">Supply to ShopZone</a></li>
+          <li><a href="about.html">Become an Affiliate</a></li>
+          <li><a href="about.html">Advertise Your Products</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Payment Products</h4>
+        <ul class="footer-ul">
+          <li><a href="cart.html">ShopZone Rewards Visa</a></li>
+          <li><a href="cart.html">ShopZone Pay Balance</a></li>
+          <li><a href="cart.html">Gift Cards & Reload</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Let Us Help You</h4>
+        <ul class="footer-ul">
+          <li><a href="orders.html">Your Account</a></li>
+          <li><a href="orders.html">Your Orders</a></li>
+          <li><a href="contact.html">Shipping Rates & Policies</a></li>
+          <li><a href="contact.html">Returns & Replacements</a></li>
+          <li><a href="contact.html">Customer Service Help</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-mid">
+      <div class="footer-logo">Shop<span>Zone</span></div>
+      <button class="footer-lang-btn">🌐 English</button>
+      <button class="footer-currency-btn">💵 USD - U.S. Dollar</button>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal-links">
+        <a href="about.html">Conditions of Use</a>
+        <a href="about.html">Privacy Notice</a>
+        <a href="about.html">Your Ads Privacy Choices</a>
+      </div>
+      <div class="footer-copyright">
+        © 1996-2026, ShopZone.com, Inc. or its affiliates. Built for learning purposes using Vanilla JavaScript & DummyJSON API.
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Modules -->
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>
