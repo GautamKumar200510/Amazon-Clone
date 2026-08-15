@@ -1,57 +1,164 @@
-# ShopZone - Amazon Clone
+# 🛒 Amazon Clone
 
-A feature-rich, fully responsive e-commerce platform inspired by Amazon, built with pure **HTML5**, **CSS3**, and **Vanilla JavaScript**. Products are dynamically fetched from the **DummyJSON API**.
+A modern and responsive **Amazon Clone** built using **HTML, CSS, JavaScript, and Vite**. This project recreates the core shopping experience of Amazon with multiple pages, responsive UI, product listings, authentication pages, cart functionality, and a clean user interface.
+
+🌐 **Live Demo:** https://amazon-clone-murex-two.vercel.app/
+
+
+## 📌 Features
+
+* 🏠 Responsive Home Page
+* 🔍 Product Search UI
+* 📦 Product Listing Page
+* 🛍️ Product Details Page
+* 🛒 Shopping Cart
+* 💳 Checkout Page
+* 📑 Orders Page
+* 🔐 Login & Signup Pages
+* 👤 About & Contact Pages
+* 📱 Mobile-Friendly Design
+* ⚡ Fast Performance with Vite
 
 ---
 
-## 🌟 Key Features
+## 🛠️ Tech Stack
 
-- 🛍️ **Dynamic Product Catalog**: 40+ products fetched dynamically from `https://dummyjson.com/products`.
-- 🔍 **Live Search & Autocomplete**: Instant search suggestions with term highlighting and category filtering.
-- 🛒 **Persistent Shopping Cart**: Incremental quantity controls, coupon discount codes (`SHOP10`, `SUPER20`), tax calculation, free shipping threshold, and LocalStorage persistence.
-- 💳 **Seamless Checkout**: Address form, multi-payment selection, order summary, and order confirmation modal with generated reference numbers.
-- 📱 **Fully Responsive**: Desktop grid layout, tablet views, and mobile drawer menu.
-- 🌙 **Dark Mode Toggle**: Built-in dark/light theme switcher with persistent user preference.
-- 📦 **Order History**: Track past orders, view invoices, and re-order items.
-- ⚡ **Product Quick View**: Modal overlay for rapid product inspection without full page reloads.
-- 🎨 **Amazon-Style UI**: Signature navy & orange color palette, badge styles, and rating stars.
+| Technology        | Purpose                     |
+| ----------------- | --------------------------- |
+| HTML5             | Structure                   |
+| CSS3              | Styling & Responsive Design |
+| JavaScript (ES6+) | Functionality               |
+| Vite              | Development & Build Tool    |
 
 ---
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```
 Amazon-Clone/
-├── index.html           # Homepage with hero slider, deals & quad cards
-├── products.html        # Catalog page with multi-filter sidebar & sorting
-├── product.html         # Detailed product page with gallery & reviews
-├── cart.html            # Shopping cart with totals & coupon system
-├── checkout.html        # Checkout page with shipping address & payment
-├── login.html           # Sign-In page with form validation
-├── signup.html          # Registration page with password toggles
-├── orders.html          # Order history & delivery tracking
-├── about.html           # About ShopZone mission & company stats
-├── contact.html         # Customer Service help desk & FAQs
 │
+├── assets/
 ├── css/
-│   ├── style.css        # Base reset, variables, utility classes & modal
-│   ├── navbar.css       # Header, search bar, location picker & drawer
-│   ├── product.css      # Product cards, grids, detail gallery & reviews
-│   ├── footer.css       # Multi-column footer & newsletter bar
-│   └── responsive.css   # Tablet & mobile media query breakpoints
+├── js/
+├── src/
 │
-└── js/
-    ├── app.js           # Global state, cart badge sync, toast notifications & theme
-    ├── auth.js          # Authentication handlers & password toggles
-    ├── cart.js          # Cart items management & checkout calculations
-    ├── products.js      # DummyJSON API integration & detail page builder
-    ├── search.js        # Debounced live search autocomplete
-    └── slider.js        # Hero banner carousel controller
+├── index.html
+├── products.html
+├── product.html
+├── cart.html
+├── checkout.html
+├── orders.html
+├── login.html
+├── signup.html
+├── about.html
+├── contact.html
+│
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+└── README.md
 ```
 
 ---
 
-## 🚀 How to Run
+## 🚀 Getting Started
 
-1. Open `index.html` in any modern web browser or run via Vite dev server.
-2. Search products, add items to cart, apply coupon code `SHOP10`, and proceed through checkout!
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/GautamKumar200510/Amazon-Clone.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd Amazon-Clone
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the Development Server
+
+```bash
+npm run dev
+```
+
+### 5. Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 📸 Screenshots
+
+<img width="1912" height="917" alt="Screenshot 2026-08-15 091732" src="https://github.com/user-attachments/assets/dc1009c5-e346-4b26-81a8-6d78e765fb49" />
+
+
+## 🎯 Future Improvements
+
+* ❤️ Wishlist Feature
+* 💰 Payment Gateway Integration
+* 🔐 Firebase Authentication
+* 🌙 Dark Mode
+* ⭐ Product Ratings & Reviews
+* 📦 Order Tracking
+* 🔔 Notifications
+* 💬 Customer Support Chat
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create your feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to the branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 👨‍💻 Developer
+
+**Gautam Kumar**
+
+GitHub:
+https://github.com/GautamKumar200510
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, please consider giving it a **⭐ Star** on GitHub.
+
+It motivates me to build more amazing open-source projects.
+
+---
+
+## 📄 License
+
+This project is created for **educational and learning purposes only** and is **not affiliated with Amazon** in any way. All trademarks and logos belong to their respective owners.
+
+© 2026 Gautam Kumar. All Rights Reserved.
