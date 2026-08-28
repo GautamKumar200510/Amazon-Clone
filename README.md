@@ -19,18 +19,7 @@ A modern and responsive **Amazon Clone** built using **HTML, CSS, JavaScript, an
 * 📱 Mobile-Friendly Design
 * ⚡ Fast Performance with Vite
 
----
 
-## 🛠️ Tech Stack
-
-| Technology        | Purpose                     |
-| ----------------- | --------------------------- |
-| HTML5             | Structure                   |
-| CSS3              | Styling & Responsive Design |
-| JavaScript (ES6+) | Functionality               |
-| Vite              | Development & Build Tool    |
-
----
 
 ## 📂 Project Structure
 
