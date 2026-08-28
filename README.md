@@ -46,45 +46,6 @@ Amazon-Clone/
 ├── vite.config.ts
 ├── tsconfig.json
 └── README.md
-```
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/GautamKumar200510/Amazon-Clone.git
-```
-
-### 2. Navigate to the Project
-
-```bash
-cd Amazon-Clone
-```
-
-### 3. Install Dependencies
-
-```bash
-npm install
-```
-
-### 4. Run the Development Server
-
-```bash
-npm run dev
-```
-
-### 5. Build for Production
-
-```bash
-npm run build
-```
-
----
-
-## 📸 Screenshots
 
 <img width="1912" height="917" alt="Screenshot 2026-08-15 091732" src="https://github.com/user-attachments/assets/dc1009c5-e346-4b26-81a8-6d78e765fb49" />
 
