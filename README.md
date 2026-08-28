@@ -4,6 +4,8 @@ A modern and responsive **Amazon Clone** built using **HTML, CSS, JavaScript, an
 
 🌐 **Live Demo:** https://amazon-clone-murex-two.vercel.app/
 
+<img width="1912" height="917" alt="Screenshot 2026-08-15 091732" src="https://github.com/user-attachments/assets/dc1009c5-e346-4b26-81a8-6d78e765fb49" />
+
 
 ## 📌 Features
 
@@ -47,7 +49,7 @@ Amazon-Clone/
 ├── tsconfig.json
 └── README.md
 
-<img width="1912" height="917" alt="Screenshot 2026-08-15 091732" src="https://github.com/user-attachments/assets/dc1009c5-e346-4b26-81a8-6d78e765fb49" />
+
 
 
 ## 🎯 Future Improvements
