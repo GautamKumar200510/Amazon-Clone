@@ -1,13 +1,13 @@
-# 🛒 Amazon Clone
+ Amazon Clone
 
 A modern and responsive **Amazon Clone** built using **HTML, CSS, JavaScript, and Vite**. This project recreates the core shopping experience of Amazon with multiple pages, responsive UI, product listings, authentication pages, cart functionality, and a clean user interface.
 
-🌐 **Live Demo:** https://amazon-clone-murex-two.vercel.app/
+Live Demo: https://amazon-clone-murex-two.vercel.app/
 
 <img width="1912" height="917" alt="Screenshot 2026-08-15 091732" src="https://github.com/user-attachments/assets/dc1009c5-e346-4b26-81a8-6d78e765fb49" />
 
 
-## 📌 Features
+ Features
 
 * 🏠 Responsive Home Page
 * 🔍 Product Search UI
@@ -23,7 +23,7 @@ A modern and responsive **Amazon Clone** built using **HTML, CSS, JavaScript, an
 
 
 
-## 📂 Project Structure
+ Project Structure
 
 ```
 Amazon-Clone/
@@ -52,7 +52,7 @@ Amazon-Clone/
 
 
 
-## 🎯 Future Improvements
+ Future Improvements
 
 * ❤️ Wishlist Feature
 * 💰 Payment Gateway Integration
@@ -65,7 +65,7 @@ Amazon-Clone/
 
 ---
 
-## 🤝 Contributing
+ Contributing
 
 Contributions are welcome!
 
@@ -92,9 +92,9 @@ git push origin feature-name
 
 ---
 
-## 👨‍💻 Developer
+ Developer
 
-**Gautam Kumar**
+Gautam Kumar
 
 GitHub:
 https://github.com/GautamKumar200510
